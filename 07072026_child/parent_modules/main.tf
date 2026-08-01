@@ -5,6 +5,10 @@ module "rg" {
       name     = "rg-ankur"
       location = "eastus"
     }
+    rg2 = {
+      name     = "rg-nishu"
+      location = "eastus"
+    }
   }
 
 }
